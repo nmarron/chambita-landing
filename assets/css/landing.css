@@ -36,11 +36,11 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 70% 60% at 50% 45%, rgba(var(--brand-rgb), 0.4) 0%, rgba(var(--brand-rgb), 0) 70%),
+    radial-gradient(ellipse 48% 65% at 50% 45%, rgba(var(--brand-rgb), 0.22) 0%, rgba(var(--brand-rgb), 0) 70%),
     linear-gradient(180deg,
-      rgba(var(--night-rgb), 0.48) 0%,
-      rgba(var(--night-rgb), 0.68) 55%,
-      rgba(var(--night-rgb), 0.94) 100%);
+      rgba(var(--night-rgb), 0.12) 0%,
+      rgba(var(--night-rgb), 0.28) 55%,
+      rgba(var(--night-rgb), 0.58) 100%);
   pointer-events: none;
 }
 
