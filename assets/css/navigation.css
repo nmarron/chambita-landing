@@ -14,8 +14,8 @@
   gap: 20px;
   border: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.95);
-  box-shadow: 0 8px 36px rgba(16, 42, 96, 0.12);
+  background: rgba(var(--white-rgb), 0.95);
+  box-shadow: 0 8px 36px rgba(var(--brand-rgb), 0.12);
   transition:
     max-width 0.25s ease,
     min-height 0.25s ease,
@@ -25,7 +25,7 @@
 
 @supports (backdrop-filter: blur(20px)) {
   .landing-header {
-    background: rgba(255, 255, 255, 0.86);
+    background: rgba(var(--white-rgb), 0.86);
     backdrop-filter: blur(20px);
   }
 }
@@ -33,7 +33,7 @@
 .landing-header.is-scrolled {
   max-width: 1080px;
   min-height: 64px;
-  box-shadow: 0 8px 32px rgba(16, 42, 96, 0.16);
+  box-shadow: 0 8px 32px rgba(var(--brand-rgb), 0.16);
 }
 
 .landing-brand {
@@ -41,7 +41,7 @@
   align-items: center;
   gap: 9px;
   text-decoration: none;
-  color: #fff;
+  color: var(--white);
   flex-shrink: 0;
   align-self: stretch;
   padding: 8px 18px;
@@ -50,20 +50,17 @@
 }
 
 .landing-brand img {
-  width: 60px;
-  height: 60px;
-  border-radius: 10px;
+  width: 58px;
+  height: 36px;
+  object-fit: contain;
 }
 
 .landing-brand > span {
-  font-size: 30px;
+  font-size: 25px;
   font-weight: 800;
   letter-spacing: -0.7px;
 }
 
-.landing-brand .brand-go {
-  color: var(--brand-red);
-}
 
 .landing-nav,
 .nav-actions {
@@ -82,7 +79,7 @@
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
-  font: 500 16px/1.4 'Manrope', sans-serif;
+  font: 500 16px/1.4 var(--sans);
   text-decoration: none;
   cursor: pointer;
   transition:
@@ -118,11 +115,11 @@
   justify-content: center;
   gap: 14px;
   padding: 12px 21px;
-  background: var(--brand-red);
+  background: var(--brand-orange);
   border-radius: 999px;
-  color: #fff;
+  color: var(--brand-night);
   text-decoration: none;
-  font-family: 'Manrope', sans-serif;
+  font-family: var(--sans);
   font-size: 15px;
   font-weight: 600;
   transition:
@@ -131,7 +128,7 @@
 }
 
 .download-link:hover {
-  background: var(--brand-red);
+  background: var(--brand-orange);
   filter: brightness(0.9);
   transform: translateY(-1px);
   text-decoration: none;
@@ -167,7 +164,7 @@
   border: 1px solid var(--border);
   border-radius: 24px;
   background: var(--bg);
-  box-shadow: 0 20px 60px rgba(16, 42, 96, 0.18);
+  box-shadow: 0 20px 60px rgba(var(--brand-rgb), 0.18);
 }
 
 .audience-panel:not([hidden]) {
@@ -301,7 +298,7 @@
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1024px) {
   .landing-header {
     --nav-offset: 12px;
     inset-inline: 12px;
@@ -320,7 +317,7 @@
 
   .landing-brand img {
     width: 40px;
-    height: 40px;
+    height: 28px;
   }
 
   .download-link {
@@ -345,7 +342,7 @@
     background: var(--bg);
     border: 1px solid var(--border);
     border-radius: 24px;
-    box-shadow: 0 16px 40px rgba(16, 42, 96, 0.15);
+    box-shadow: 0 16px 40px rgba(var(--brand-rgb), 0.15);
     flex-direction: column;
     align-items: stretch;
     max-height: calc(100dvh - 110px);
@@ -407,4 +404,9 @@
     transition: none;
     animation: none;
   }
+}
+/* The longer brand name keeps its space on narrow phones. Download stays in the hero. */
+@media (max-width: 480px) {
+  .nav-actions .download-link { display: none; }
+  .landing-brand { padding-inline: 14px; }
 }

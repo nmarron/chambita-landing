@@ -90,7 +90,7 @@ body {
 
 .auth-field input:focus {
   border-color: var(--accent);
-  background: #fff;
+  background: var(--white);
 }
 
 .auth-field-input-wrap {
@@ -147,7 +147,7 @@ body {
   border-radius: 10px;
   border: none;
   background: var(--accent);
-  color: #fff;
+  color: var(--white);
   font-family: var(--sans);
   font-size: 15px;
   font-weight: 600;

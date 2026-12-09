@@ -42,7 +42,7 @@
   align-items: center;
   gap: 10px;
   background: var(--text);
-  color: #fff;
+  color: var(--white);
   padding: 12px 22px;
   border-radius: 12px;
   transition: opacity 0.15s, transform 0.1s;

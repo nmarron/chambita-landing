@@ -7,7 +7,7 @@
   const toggle = header.querySelector('.nav-toggle');
   const trigger = header.querySelector('.nav-disclosure-trigger');
   const panel = header.querySelector('#audience-panel');
-  const mobile = window.matchMedia('(max-width: 800px)');
+  const mobile = window.matchMedia('(max-width: 1024px)');
   const setAudience = open => {
     trigger.setAttribute('aria-expanded', String(open));
     panel.hidden = !open;

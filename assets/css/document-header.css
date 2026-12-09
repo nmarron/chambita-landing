@@ -4,7 +4,7 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255,255,255,0.92);
+  background: rgba(var(--white-rgb), 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   padding: 0 32px;
@@ -22,15 +22,15 @@
 }
 
 .site-header-logo img {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
+  width: 48px;
+  height: 28px;
+  object-fit: contain;
 }
 
 .site-header-logo span {
   font-size: 16px;
   font-weight: 800;
-  background: linear-gradient(90deg, #102A60, #0756AD);
+  background: linear-gradient(90deg, var(--brand-blue), var(--accent2));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   letter-spacing: -0.3px;
@@ -51,3 +51,12 @@
 
 .site-header-nav a:hover,
 .site-header-nav a.active { color: var(--accent); }
+
+@media (max-width: 800px) {
+  .site-header { padding-inline: 20px; }
+  .site-header-nav { gap: 12px; }
+}
+@media (max-width: 540px) {
+  .site-header { padding-inline: 16px; }
+  .site-header-nav { display: none; }
+}

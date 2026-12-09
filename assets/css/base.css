@@ -1,14 +1,34 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap');
 
 :root {
-  --brand-blue: #102A60;
+  --brand-night: #090D30;
+  --brand-orange: #FF7A45;
+  --brand-sun: #FFA552;
+  --brand-cream: #FFF6B0;
+  --shadow-soft: rgba(var(--brand-rgb), 0.04);
+  --white: #FFFFFF;
+  --brand-rgb: 11, 22, 96;
+  --night-rgb: 9, 13, 48;
+  --white-rgb: 255, 255, 255;
+  --black-rgb: 0, 0, 0;
+  --danger-rgb: 229, 62, 62;
+  --urgent-text-rgb: 59, 37, 0;
+  --urgent-start: #FBD466;
+  --urgent-end: #F2A43A;
+  --urgent-accent: #7A4800;
+  --urgent-text: #3B2500;
+  --verified-start: #22A85B;
+  --verified-end: #138A45;
+  --danger-bg: #FEF2F2;
+  --success-bg: #F0FDF4;
+  --brand-blue: #0B1660;
   --brand-blue-hover: #18366F;
   --brand-yellow: #FCD21C;
   --brand-red: #EF302B;
-  --brand-accent: #2684FF;
+  --brand-accent: #1675FA;
   --bg:       #ffffff;
   --surface:  #F5F7FC;
-  --border:   rgba(16, 42, 96, 0.1);
+  --border:   rgba(var(--brand-rgb), 0.1);
   --text:     #18233F;
   --muted:    #53617B;
   --faint:    #65718A;
@@ -18,7 +38,7 @@
   --danger:   #e53e3e;
   --success:  #38a169;
   --mono:     'DM Mono', monospace;
-  --sans:     'DM Sans', system-ui, sans-serif;
+  --sans:     'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /auth/
 
-Sitemap: https://chambita.app/sitemap.xml
+Sitemap: https://chambago.com.mx/sitemap.xml
