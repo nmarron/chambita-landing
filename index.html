@@ -111,15 +111,9 @@
   <main id="contenido">
   <section class="hero">
     <div class="hero-videos" aria-hidden="true">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-1.jpg" data-story-video>
-        <source src="/assets/video/hero-1.mp4" type="video/mp4" />
-      </video>
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-2.jpg" data-story-video>
-        <source src="/assets/video/hero-2.mp4" type="video/mp4" />
-      </video>
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-3.jpg" data-story-video>
-        <source src="/assets/video/hero-3.mp4" type="video/mp4" />
-      </video>
+      <video class="hero-video" muted loop playsinline preload="none" poster="/assets/video/hero-1.webp" data-src="/assets/video/hero-1.mp4" data-story-video></video>
+      <video class="hero-video" muted loop playsinline preload="none" poster="/assets/video/hero-2.webp" data-src="/assets/video/hero-2.mp4" data-story-video></video>
+      <video class="hero-video" muted loop playsinline preload="none" data-poster="/assets/video/hero-3.webp" data-src="/assets/video/hero-3.mp4" data-story-video></video>
     </div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -425,6 +419,6 @@
   </footer>
 
   <script src="/assets/js/parallax.js" defer></script>
-  <script src="/assets/js/story-video.js" defer></script>
+  <script src="/assets/js/story-video.js?v=2" defer></script>
 </body>
 </html>
